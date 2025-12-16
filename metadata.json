@@ -1,0 +1,7 @@
+{
+  "name": "Nova Medical Campus (large scale )",
+  "description": "A premium, large-scale hospital website featuring appointment booking, doctor directories, and an AI-powered health assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
